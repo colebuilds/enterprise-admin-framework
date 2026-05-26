@@ -38,7 +38,7 @@
     "@tanstack/vue-query": "catalog:",
     "@vueuse/core": "catalog:",
     "cross-env": "catalog:",
-    "date-fns": "^4.1.0",
+    "date-fns": "^4.3.0",
     "date-fns-tz": "^3.2.0",
     "lodash-es": "^4.17.23",
     "naive-ui": "catalog:",
